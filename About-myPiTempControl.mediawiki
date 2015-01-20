@@ -1,0 +1,12 @@
+== What myPiTempControl is ==
+
+myPiTempControl is a project in which a Raspberry Pi model B controls the temperature of a fridge and its environment via some I2C DS1820 temperature sensors.
+
+The project contains 
+
+* source code (Python, shell scripts and what is needed codewise)
+* electric schemes 
+* my notes to this and that
+* ...
+
+Hopefully this might help or inspire other people 
