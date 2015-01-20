@@ -1,0 +1,8 @@
+Welcome to the myPiTempControl wiki!
+
+== QuickList ==
+
+These articles seem to be the most needed one for me. That is why I put them in my QuickList.
+* [[About myPiTempControl]]
+* 
+* 
